@@ -1,0 +1,13 @@
+{
+  "token": "SEU_,TOKEN_AQUI",
+  "clientId": "O_CLIENT_ID_DO_SEU_BOT_AQUI",
+  "groqApiKey": "SUA_KEY_GROQ_AQUI",
+
+  "botNome": "GroqBot",
+  "donoName": "Miguel_modz",
+  "ownerId": "SEU_ID_DO_DONO_AQUI",
+
+  "botContent": "Você é um assistente útil em um servidor Discord.",
+
+  "AVISO": "POR FAVOR NÃO MODIFIQUE ESSE CONFIG.JSON E A PARTE DO JSON. QUANDO FOR COLOCAR O ID USE O COMANDO /MEU-ID",
+}
